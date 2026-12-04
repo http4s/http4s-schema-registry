@@ -10,7 +10,7 @@ Add the following line to your `build.sbt` file, replacing `version` with a [rel
 libraryDependencies += "org.http4s" %% "http4s-schema-registry" % version
 ```
 
-Published for Scala 2.13 and 3.3, [Scala.js](https://www.scala-js.org) 1.22, and [Scala Native](https://scala-native.org) 0.5.<br>
+Published for Scala 2.13 and 3.3, [Scala.js](https://www.scala-js.org) 1.23, and [Scala Native](https://scala-native.org) 0.5.<br>
 If you are using Scala.js or Scala Native, then replace `%%` with `%%%`.
 
 ## Usage
