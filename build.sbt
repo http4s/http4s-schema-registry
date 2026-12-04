@@ -11,7 +11,7 @@ val scala3Version = "3.3.9"
 val schemaRegistryImage = "confluentinc/cp-schema-registry:8.4.0"
 val testcontainersVersion = "2.0.5"
 val vaultVersion = "3.7.0"
-val weaverVersion = "0.13.0"
+val weaverVersion = "0.13.1"
 
 inThisBuild(
   Seq(
