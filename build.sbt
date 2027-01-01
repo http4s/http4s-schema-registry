@@ -12,7 +12,7 @@ val schemaRegistryImage = "confluentinc/cp-schema-registry:8.4.1"
 val slf4jNopVersion = "2.0.20"
 val testcontainersVersion = "2.0.5"
 val vaultVersion = "3.7.0"
-val weaverVersion = "0.13.1"
+val weaverVersion = "0.13.2"
 
 inThisBuild(
   Seq(
