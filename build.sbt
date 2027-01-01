@@ -19,6 +19,7 @@ inThisBuild(
     crossScalaVersions := Seq(scala213Version, scala3Version),
     developers := List(tlGitHubDev("vlovgr", "Viktor Rudebeck")),
     githubWorkflowJavaVersions := Seq(JavaSpec.temurin("17")),
+    githubWorkflowOSes := Seq("ubuntu-24.04"),
     licenses := Seq(License.Apache2),
     mergifyLabelPaths := Map.empty,
     mergifyRequiredJobs += "site",
